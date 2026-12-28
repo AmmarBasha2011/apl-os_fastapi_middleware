@@ -1,0 +1,20 @@
+{
+  "name": "os_fastapi_middleware",
+  "package": "os-fastapi-middleware",
+  "version": "1.0.0",
+  "title": "مكتبة os_fastapi_middleware للغة APL",
+  "description": "مكتبة os_fastapi_middleware للغة APL. كلمات عربية للغة APL تلف حزمة os_fastapi_middleware.",
+  "entry": "os_fastapi_middleware_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "os-fastapi-middleware"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "os_fastapi_middleware"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-os_fastapi_middleware"
+}
